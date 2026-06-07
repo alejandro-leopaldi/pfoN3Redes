@@ -1,0 +1,8 @@
+CREATE DATABASE pfo3;
+
+CREATE TABLE tareas (
+    id SERIAL PRIMARY KEY,
+    tarea TEXT,
+    resultado TEXT,
+    fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
